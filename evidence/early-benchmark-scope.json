@@ -1,0 +1,10 @@
+{
+  "source_sha256": "84e5053b19c70091572eeff95fa1a70eb4af39cde8fa5615369834f9e1d50bc0",
+  "verbatim_selected_lines": [
+    "- no model file could be hashed",
+    "Sanity checks: **11 of 12**.",
+    "| I2 | fail | the answer is not one strict JSON value (Expecting value: line 1 column 1 (char 0)) |",
+    "- No request failed."
+  ],
+  "date": "2026-12-15"
+}

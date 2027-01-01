@@ -1,0 +1,99 @@
+{
+  "price_snapshot": "2026-12-31",
+  "electricity_usd_per_kwh_assumption": 0.12,
+  "assumption_scope": "Owner-selected calculation assumption, not a verified NYC tariff. No heating or cooling offset assumed.",
+  "request_multiplier": 1000,
+  "benchmark_source_sha256": "e0a458e677fe450853965aadecb82cd381eeac9a366379054bb6b58c79823743",
+  "providers": [
+    {
+      "model": "Gemini 4 Hydrogen",
+      "input_per_million_usd": 1.5,
+      "output_per_million_usd": 7.5,
+      "cache_read_per_million_usd": 0.075,
+      "context_window": 1048576,
+      "source": "https://openrouter.ai/google/gemini-4-hydrogen",
+      "crosscheck": "https://artificialwatch.com/llm-pricing/google"
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "input_per_million_usd": 2,
+      "output_per_million_usd": 10,
+      "cache_read_per_million_usd": 0.1,
+      "context_window": 1000000,
+      "source": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "cache_source": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "input_per_million_usd": 4,
+      "output_per_million_usd": 20,
+      "cache_read_per_million_usd": 0.2,
+      "context_window": 1000000,
+      "source": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "cache_source": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+    }
+  ],
+  "rows": [
+    {
+      "phase": "100k-main-cold",
+      "input_tokens": 105481,
+      "output_tokens": 512,
+      "cached_input_tokens": 0,
+      "gpu_mean_watts": 488.02083333333337,
+      "elapsed_seconds": 9.64836883099997,
+      "gpu_kwh_per_1000_identical_requests": 1.3079458325588793,
+      "gpu_electricity_usd_per_1000": 0.1569534999070655,
+      "api_estimate_usd_per_1000": {
+        "Gemini 4 Hydrogen": 162.0615,
+        "Claude Sonnet 5.6": 216.082,
+        "Claude Opus 5.6": 432.164
+      }
+    },
+    {
+      "phase": "100k-main-cached",
+      "input_tokens": 105481,
+      "output_tokens": 512,
+      "cached_input_tokens": 102400,
+      "gpu_mean_watts": 496.0,
+      "elapsed_seconds": 2.0794350820001455,
+      "gpu_kwh_per_1000_identical_requests": 0.28649994463113115,
+      "gpu_electricity_usd_per_1000": 0.03437999335573574,
+      "api_estimate_usd_per_1000": {
+        "Gemini 4 Hydrogen": 16.1415,
+        "Claude Sonnet 5.6": 21.522,
+        "Claude Opus 5.6": 43.044
+      }
+    },
+    {
+      "phase": "near-1m-cold",
+      "input_tokens": 979317,
+      "output_tokens": 512,
+      "cached_input_tokens": 0,
+      "gpu_mean_watts": 493.1264957264957,
+      "elapsed_seconds": 117.91094506399986,
+      "gpu_kwh_per_1000_identical_requests": 16.151391985335998,
+      "gpu_electricity_usd_per_1000": 1.9381670382403198,
+      "api_estimate_usd_per_1000": {
+        "Gemini 4 Hydrogen": 1472.8155,
+        "Claude Sonnet 5.6": 1963.754,
+        "Claude Opus 5.6": 3927.508
+      }
+    },
+    {
+      "phase": "near-1m-cached",
+      "input_tokens": 979317,
+      "output_tokens": 512,
+      "cached_input_tokens": 976896,
+      "gpu_mean_watts": 390.8965517241379,
+      "elapsed_seconds": 5.844926992999945,
+      "gpu_kwh_per_1000_identical_requests": 0.6346560574008369,
+      "gpu_electricity_usd_per_1000": 0.07615872688810042,
+      "api_estimate_usd_per_1000": {
+        "Gemini 4 Hydrogen": 80.7387,
+        "Claude Sonnet 5.6": 107.6516,
+        "Claude Opus 5.6": 215.3032
+      }
+    }
+  ],
+  "qualification": "Extrapolation from individual cold/cached tests, not 1000 executed requests. GPU-only energy from mean telemetry times elapsed seconds, not wall metering. API cost assumes the same token counts and cache hits, excludes cache creation/storage, extra reasoning/tools, discounts and other charges. No claim of equivalent intelligence. GPT-6.2 Sol excluded because max input 922000 tokens cannot fit the larger 979317 token workload."
+}

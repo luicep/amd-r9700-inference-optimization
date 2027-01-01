@@ -1,0 +1,22 @@
+Offline verification of collected evidence (not a live system test)
+PASS: evidence file integrity (4 files)
+Original benchmark: custom track, 65536-token configured context
+PASS: short decode rate and repetition count agree with original receipt excerpt
+  short: 138.6 tok/s (133.3–139.1), n=3
+PASS: prompt-4k decode rate and repetition count agree with original receipt excerpt
+  prompt-4k: 128.3 tok/s (116.2–139.7), n=3
+PASS: prompt-16k decode rate and repetition count agree with original receipt excerpt
+  prompt-16k: 127.7 tok/s (122.0–131.9), n=3
+PASS: sanity checks: 11/12
+PASS: Hermes historical QA totals agree with original excerpt
+  {"PASS": 134, "LIMIT": 1, "REVIEW": 8, "INFO": 26, "NOT RUN": 8}
+PASS: 4 prior custom source hashes match as recorded
+Current collected file identities:
+  hermes-sable-desktop | 343 bytes
+  hermes-desktop-professional | 440883 bytes
+  professional33.py | 11260 bytes
+  professional-terminal-toolbar.tsx | 5407 bytes
+  professional-workspace.ts | 674 bytes
+  sidebar-order.ts | 14912 bytes
+  hermes-sable-local.desktop | 171 bytes
+The benchmark is nonconforming; these checks do not certify a running agent.

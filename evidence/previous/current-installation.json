@@ -1,0 +1,63 @@
+{
+  "source": "C01",
+  "observed_date_local": "2026-12-26",
+  "files": [
+    {
+      "file": "hermes-sable-desktop",
+      "sha256": "55f61d39015ddf7f4dd9861a2c95e2353b28a8cdc1e662a1ce1cb107dbf28687",
+      "bytes": 343,
+      "matches_earlier_collected_source": false
+    },
+    {
+      "file": "hermes-desktop-professional",
+      "sha256": "ca42bab2f449839266f8d0f52fd5e842d884fc0673858d9c1553cbee009bee7f",
+      "bytes": 440883,
+      "matches_earlier_collected_source": false
+    },
+    {
+      "file": "professional33.py",
+      "sha256": "92170da03645539274fdbd9bb7ac055a136c549e56a6e9228b49e86bc34714b3",
+      "bytes": 11260,
+      "top_level_symbols": [
+        "local_endpoint",
+        "is_local_model",
+        "is_local_agent",
+        "local_batch",
+        "parallel",
+        "problem",
+        "duplicates",
+        "limit",
+        "run",
+        "route",
+        "first_request",
+        "bind"
+      ],
+      "matches_earlier_collected_source": true
+    },
+    {
+      "file": "professional-terminal-toolbar.tsx",
+      "sha256": "68a9056bde125e3a7caf4350e553c45bbb2c6d99503d8060adb93443605a67e5",
+      "bytes": 5407,
+      "matches_earlier_collected_source": true
+    },
+    {
+      "file": "professional-workspace.ts",
+      "sha256": "cda0d0abd1821f5d292357cff0b042cbca26858331a6778d156d68bd75340aa1",
+      "bytes": 674,
+      "matches_earlier_collected_source": true
+    },
+    {
+      "file": "sidebar-order.ts",
+      "sha256": "afe2487fc4e1af2c20ad82a0e0e90bf62f085a9a4b5a4d8d002999a9c34aa42e",
+      "bytes": 14912,
+      "matches_earlier_collected_source": true
+    },
+    {
+      "file": "hermes-sable-local.desktop",
+      "sha256": "b701864fbac9c2d675b090f7502558f5ca2043263511c5d8f782665b043c3250",
+      "bytes": 171,
+      "matches_earlier_collected_source": false
+    }
+  ],
+  "qualification": "Installed source/launcher presence and byte identity. No current runtime or independent model-agent connectivity test performed."
+}

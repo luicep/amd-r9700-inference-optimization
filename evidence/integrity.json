@@ -1,0 +1,13 @@
+{
+  "benchmark-dec30.json": "e0a458e677fe450853965aadecb82cd381eeac9a366379054bb6b58c79823743",
+  "previous/benchmark-result-excerpt.md": "b0e972a8b18c5e9d54ff7ac74426ccb71574657ad63dc35a9e323154383095e2",
+  "previous/current-installation.json": "79191547b00b9191a52b4756a142c82f44becdd401d55a951263bc35cd39a2d0",
+  "previous/measurements.json": "b14b98661e9d65124f8b8c917b54e15cb6b4e0411acf29265153845e374e846b",
+  "previous/source-excerpts.json": "69ad38b5964b382429b7d772662e843998f57a86d0f6f6e61cef9512c8e9ff05",
+  "previous/terminal-verification.txt": "d1b27ecb20394fd09fcc885c6ccf63e107a3b6348faea59c730f9a6d79ac5497",
+  "early-benchmark-scope.json": "f0a5df98c8e5753e76f9f6b8dc560dd133538696dc001c907652f61d5b65ef8f",
+  "dec15-lab-identity.json": "92d4f3fbb86833167851a181307cba26524fc1195ec58169794d485aadd52bf0",
+  "radiance-reference.json": "00bf10bf8ba3a9de656c6403750c2bdd6b4f181869c441c851e7442e4133e283",
+  "hermes-native-optimization.json": "105c3a99aa17f8e1c86b717aa755fe9433e990a7bf999bdfccb64501b430603b",
+  "workload-cost-estimates.json": "e727c6b805c6125c572af2b778e22684662a0dafdc2f2083e093a0adf6339bd1"
+}

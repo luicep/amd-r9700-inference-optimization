@@ -1,0 +1,5529 @@
+{
+  "collected_at": "2026-12-31T03:37:21.486870-05:00",
+  "current_config": {
+    "bytes": 295,
+    "modified": "2026-12-15T17:46:58-05:00",
+    "qualification": "Config file only, not runtime readback.",
+    "selected_settings": {
+      "checkpoint-slots": 32,
+      "gpu-headroom-mib": 2048,
+      "kv-cache-dtype": "i8",
+      "max-model-len": 1048576,
+      "max-num-seqs": 16,
+      "num-speculative-tokens": 3,
+      "tp": 2
+    },
+    "sha256": "4c6cd9105a16bee1ca6f96abda4a9d388cbcb3b005e1325308a27e55b7d598ed"
+  },
+  "fan_service_active": true,
+  "fan_service_enabled": true,
+  "historical_runs": [
+    {
+      "dec30": true,
+      "groups": [
+        {
+          "group": 1,
+          "phase": "100k-main-cold",
+          "recomputed": {
+            "aggregate_tok_s": 53.06596472089216,
+            "completion_tokens": 512,
+            "requests": 1,
+            "wall_seconds": 9.64836883099997
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 9.64836883099997,
+              "server_timing": {
+                "cached_tokens": 0,
+                "decode_tokens_s": 276.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 9.65,
+                "ttft_seconds": 7.79
+              },
+              "tok_s": 53.06596472089216,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "phase": "100k-main-cached",
+          "recomputed": {
+            "aggregate_tok_s": 246.22071851722475,
+            "completion_tokens": 512,
+            "requests": 1,
+            "wall_seconds": 2.0794350820001455
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 2.0794350820001455,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 280.6,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 2.08,
+                "ttft_seconds": 0.25
+              },
+              "tok_s": 246.22071851722475,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "phase": "100k-delegation-4-r1",
+          "recomputed": {
+            "aggregate_tok_s": 478.879683801363,
+            "completion_tokens": 2048,
+            "requests": 4,
+            "wall_seconds": 4.276648329999944
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 3.556864230999963,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 158.1,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 3.55,
+                "ttft_seconds": 0.32
+              },
+              "tok_s": 143.94701814526618,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 3.7659945299999436,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 171.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 3.76,
+                "ttft_seconds": 0.78
+              },
+              "tok_s": 135.95346353304652,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 4.2765427409999575,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 194.7,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 4.27,
+                "ttft_seconds": 1.65
+              },
+              "tok_s": 119.7228768676546,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 4.103442121999933,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 187.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 4.1,
+                "ttft_seconds": 1.37
+              },
+              "tok_s": 124.77329636380048,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 4,
+          "phase": "100k-delegation-4-r2",
+          "recomputed": {
+            "aggregate_tok_s": 469.5785546504365,
+            "completion_tokens": 2048,
+            "requests": 4,
+            "wall_seconds": 4.361357603999977
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 3.6460823079999045,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 178.4,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 3.64,
+                "ttft_seconds": 0.78
+              },
+              "tok_s": 140.42469608451128,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 4.361256655000034,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 188.6,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 4.36,
+                "ttft_seconds": 1.65
+              },
+              "tok_s": 117.39735596918132,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 3.616452110999944,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 155.2,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 3.61,
+                "ttft_seconds": 0.32
+              },
+              "tok_s": 141.57521910567556,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 4.075074561000065,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 189.4,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 4.07,
+                "ttft_seconds": 1.37
+              },
+              "tok_s": 125.64187288743742,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 5,
+          "phase": "100k-delegation-8-r1",
+          "recomputed": {
+            "aggregate_tok_s": 604.0117005814084,
+            "completion_tokens": 4096,
+            "requests": 8,
+            "wall_seconds": 6.781325586999856
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 5.554181042999971,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 115.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 5.55,
+                "ttft_seconds": 1.12
+              },
+              "tok_s": 92.18280715665225,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.219814713999995,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 123.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.22,
+                "ttft_seconds": 2.07
+              },
+              "tok_s": 82.31756467721692,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.549431439000045,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 123.5,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.55,
+                "ttft_seconds": 2.41
+              },
+              "tok_s": 78.17472474804183,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 5.39419407399987,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 115.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 5.39,
+                "ttft_seconds": 0.96
+              },
+              "tok_s": 94.91686672302929,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.781173278999859,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 127.6,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.78,
+                "ttft_seconds": 2.77
+              },
+              "tok_s": 75.50315836723668,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.707075732000021,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 137.9,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.7,
+                "ttft_seconds": 3.0
+              },
+              "tok_s": 76.33729220578277,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.758775904999993,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 128.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.75,
+                "ttft_seconds": 2.77
+              },
+              "tok_s": 75.75336232426847,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.450265776999913,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 126.6,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.45,
+                "ttft_seconds": 2.41
+              },
+              "tok_s": 79.37657419104622,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 6,
+          "phase": "100k-delegation-8-r2",
+          "recomputed": {
+            "aggregate_tok_s": 620.3415155907584,
+            "completion_tokens": 4096,
+            "requests": 8,
+            "wall_seconds": 6.602814574000149
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 5.432009393000044,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 114.4,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 5.43,
+                "ttft_seconds": 0.96
+              },
+              "tok_s": 94.25609621732033,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.4004400129999794,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 117.7,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.4,
+                "ttft_seconds": 2.06
+              },
+              "tok_s": 79.9945002156216,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 5.118721695999966,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 127.9,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 5.12,
+                "ttft_seconds": 1.12
+              },
+              "tok_s": 100.02497311000582,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.602471218000119,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 121.5,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.6,
+                "ttft_seconds": 2.39
+              },
+              "tok_s": 77.54672199163092,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.318001295000158,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 153.9,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.31,
+                "ttft_seconds": 2.99
+              },
+              "tok_s": 81.03828665011174,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.522054318000073,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 136.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.52,
+                "ttft_seconds": 2.77
+              },
+              "tok_s": 78.50287272017079,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.533143921000146,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 123.5,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.53,
+                "ttft_seconds": 2.39
+              },
+              "tok_s": 78.36961900597758,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 6.602814574000149,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 133.5,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 6.6,
+                "ttft_seconds": 2.77
+              },
+              "tok_s": 77.5426894488448,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "phase": "100k-delegation-16-r1",
+          "recomputed": {
+            "aggregate_tok_s": 643.9554121534012,
+            "completion_tokens": 8192,
+            "requests": 16,
+            "wall_seconds": 12.721377669000049
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.72132529999999,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 93.7,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.72,
+                "ttft_seconds": 7.26
+              },
+              "tok_s": 40.24737894250691,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.411926760999904,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 99.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.41,
+                "ttft_seconds": 7.26
+              },
+              "tok_s": 41.25064624203062,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 11.953452018000007,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 89.9,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 11.95,
+                "ttft_seconds": 6.26
+              },
+              "tok_s": 42.832815092159905,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.457436959999995,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 92.1,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.45,
+                "ttft_seconds": 6.9
+              },
+              "tok_s": 41.09994709537749,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 4.2008448110000245,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 132.1,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 4.2,
+                "ttft_seconds": 0.33
+              },
+              "tok_s": 121.88024624459212,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.6418693600001,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 89.2,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.64,
+                "ttft_seconds": 6.9
+              },
+              "tok_s": 40.50033942132083,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.642240725999955,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 89.2,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.64,
+                "ttft_seconds": 6.9
+              },
+              "tok_s": 40.4991497232784,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.586238928000057,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 90.0,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.58,
+                "ttft_seconds": 6.9
+              },
+              "tok_s": 40.67934852730119,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 11.587129391999952,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 85.5,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 11.58,
+                "ttft_seconds": 5.6
+              },
+              "tok_s": 44.186958018566514,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.866710559000012,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 80.5,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.86,
+                "ttft_seconds": 4.52
+              },
+              "tok_s": 47.116374106049236,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.985608531999787,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 79.1,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.98,
+                "ttft_seconds": 4.52
+              },
+              "tok_s": 46.60643045022077,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 12.641795329999923,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 89.2,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 12.64,
+                "ttft_seconds": 6.9
+              },
+              "tok_s": 40.5005765901767,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.296501767999871,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 86.1,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.29,
+                "ttft_seconds": 4.35
+              },
+              "tok_s": 49.72562638616024,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.273122825999963,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 86.4,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.27,
+                "ttft_seconds": 4.35
+              },
+              "tok_s": 49.83878891277279,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 12.671704994000038,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 88.7,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 12.67,
+                "ttft_seconds": 6.9
+              },
+              "tok_s": 40.40498103786573,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.560939471999973,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 82.4,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.55,
+                "ttft_seconds": 4.35
+              },
+              "tok_s": 48.48053540667062,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "phase": "100k-delegation-16-r2",
+          "recomputed": {
+            "aggregate_tok_s": 660.4208518511917,
+            "completion_tokens": 8192,
+            "requests": 16,
+            "wall_seconds": 12.404211613000143
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.1689037000001,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 101.4,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.16,
+                "ttft_seconds": 7.12
+              },
+              "tok_s": 42.07445572931896,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 3.789861157000132,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 148.0,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 3.78,
+                "ttft_seconds": 0.33
+              },
+              "tok_s": 135.09729744434068,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.199112901000035,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 94.9,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.19,
+                "ttft_seconds": 6.81
+              },
+              "tok_s": 41.97026490000172,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.242540571999825,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 99.9,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.24,
+                "ttft_seconds": 7.12
+              },
+              "tok_s": 41.82138478438095,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 11.86836882800003,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 80.4,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 11.86,
+                "ttft_seconds": 5.51
+              },
+              "tok_s": 43.139879407192176,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.279147524999871,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 93.5,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.27,
+                "ttft_seconds": 6.81
+              },
+              "tok_s": 41.69670565139703,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.267373318999944,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 93.7,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.26,
+                "ttft_seconds": 6.81
+              },
+              "tok_s": 41.736726085200694,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.33220659299991,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 98.2,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.33,
+                "ttft_seconds": 7.12
+              },
+              "tok_s": 41.517306423541825,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105481,
+              "seconds": 12.403960654999992,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 91.4,
+                "generated_tokens": 512,
+                "prompt_tokens": 105481,
+                "server_seconds": 12.4,
+                "ttft_seconds": 6.81
+              },
+              "tok_s": 41.277138346421204,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.476845511999954,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 82.3,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.47,
+                "ttft_seconds": 4.26
+              },
+              "tok_s": 48.86967164053017,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 11.598311274000025,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 84.0,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 11.59,
+                "ttft_seconds": 5.51
+              },
+              "tok_s": 44.14435756244551,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.49997132600015,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 84.2,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.49,
+                "ttft_seconds": 4.43
+              },
+              "tok_s": 48.762037924063634,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.521873254999946,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 81.8,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.51,
+                "ttft_seconds": 4.26
+              },
+              "tok_s": 48.660536730633964,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 12.120638870999983,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 90.5,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 12.11,
+                "ttft_seconds": 6.47
+              },
+              "tok_s": 42.24199775681946,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 10.807973850000053,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 80.2,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 10.8,
+                "ttft_seconds": 4.43
+              },
+              "tok_s": 47.37243142015906,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105482,
+              "seconds": 9.939829919999966,
+              "server_timing": {
+                "cached_tokens": 102400,
+                "decode_tokens_s": 90.2,
+                "generated_tokens": 512,
+                "prompt_tokens": 105482,
+                "server_seconds": 9.93,
+                "ttft_seconds": 4.26
+              },
+              "tok_s": 51.509935695157424,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 9,
+          "phase": "near-1m-cold",
+          "recomputed": {
+            "aggregate_tok_s": 4.3422601669598695,
+            "completion_tokens": 512,
+            "requests": 1,
+            "wall_seconds": 117.91094506399986
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 979317,
+              "seconds": 117.91094506399986,
+              "server_timing": {
+                "cached_tokens": 0,
+                "decode_tokens_s": 98.8,
+                "generated_tokens": 512,
+                "prompt_tokens": 979317,
+                "server_seconds": 117.88,
+                "ttft_seconds": 112.65
+              },
+              "tok_s": 4.3422601669598695,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "phase": "near-1m-cached",
+          "recomputed": {
+            "aggregate_tok_s": 87.59733023409636,
+            "completion_tokens": 512,
+            "requests": 1,
+            "wall_seconds": 5.844926992999945
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 976896,
+              "finish_reason": "length",
+              "prompt_tokens": 979317,
+              "seconds": 5.844926992999945,
+              "server_timing": {
+                "cached_tokens": 976896,
+                "decode_tokens_s": 95.6,
+                "generated_tokens": 512,
+                "prompt_tokens": 979317,
+                "server_seconds": 5.82,
+                "ttft_seconds": 0.46
+              },
+              "tok_s": 87.59733023409636,
+              "tokens": 512
+            }
+          ]
+        }
+      ],
+      "kind": "extended context",
+      "requests_source": {
+        "bytes": 370251,
+        "modified": "2026-12-30T19:51:08-05:00",
+        "sha256": "ca5f840c33acf24b85ba0af795282caf7087e7e0ebb0cf967c0941c37f697979"
+      },
+      "run": 1,
+      "summary_source": {
+        "bytes": 5485,
+        "modified": "2026-12-30T19:51:08-05:00",
+        "sha256": "b6e813106eb80f25ea261133c23ee2b52a2129d516f32cfd67eabb359853cc9c"
+      },
+      "telemetry": {
+        "aggregates": [
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.74603174603175,
+            "metric": "busy_percent",
+            "min": 91,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3232.0,
+            "mean": 2870.9523809523807,
+            "metric": "core_mhz",
+            "min": 2516.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 5147.0,
+            "mean": 5079.809523809524,
+            "metric": "fan_rpm",
+            "min": 5009.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 46.0,
+            "mean": 45.82539682539682,
+            "metric": "temp_edge",
+            "min": 45.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 108.0,
+            "mean": 105.87301587301587,
+            "metric": "temp_junction",
+            "min": 102.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 72.0,
+            "mean": 71.04761904761905,
+            "metric": "temp_mem",
+            "min": 70.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1053.0,
+            "mean": 922.2063492063492,
+            "metric": "voltage_mv",
+            "min": 804.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 266.0,
+            "mean": 248.73015873015873,
+            "metric": "watts",
+            "min": 228.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.71428571428571,
+            "metric": "busy_percent",
+            "min": 90,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3265.0,
+            "mean": 2932.15873015873,
+            "metric": "core_mhz",
+            "min": 2604.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 5192.0,
+            "mean": 5049.793650793651,
+            "metric": "fan_rpm",
+            "min": 4913.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 45.0,
+            "mean": 44.06349206349206,
+            "metric": "temp_edge",
+            "min": 43.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 99.0,
+            "mean": 96.74603174603175,
+            "metric": "temp_junction",
+            "min": 93.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 70.0,
+            "mean": 69.06349206349206,
+            "metric": "temp_mem",
+            "min": 67.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1065.0,
+            "mean": 942.4761904761905,
+            "metric": "voltage_mv",
+            "min": 832.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 276.0,
+            "mean": 248.87301587301587,
+            "metric": "watts",
+            "min": 231.0,
+            "phase": "100k-delegation-16-r1",
+            "samples": 63
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.70967741935483,
+            "metric": "busy_percent",
+            "min": 91,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3186.0,
+            "mean": 2838.1451612903224,
+            "metric": "core_mhz",
+            "min": 2516.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 5251.0,
+            "mean": 5208.580645161291,
+            "metric": "fan_rpm",
+            "min": 5155.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 47.0,
+            "mean": 46.96774193548387,
+            "metric": "temp_edge",
+            "min": 46.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 108.0,
+            "mean": 106.53225806451613,
+            "metric": "temp_junction",
+            "min": 103.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 74.0,
+            "mean": 72.51612903225806,
+            "metric": "temp_mem",
+            "min": 72.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1033.0,
+            "mean": 911.0483870967741,
+            "metric": "voltage_mv",
+            "min": 804.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 261.0,
+            "mean": 248.61290322580646,
+            "metric": "watts",
+            "min": 222.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.69354838709677,
+            "metric": "busy_percent",
+            "min": 91,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3267.0,
+            "mean": 2901.2419354838707,
+            "metric": "core_mhz",
+            "min": 2595.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 5299.0,
+            "mean": 5230.6612903225805,
+            "metric": "fan_rpm",
+            "min": 5137.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 45.0,
+            "mean": 45.0,
+            "metric": "temp_edge",
+            "min": 45.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 99.0,
+            "mean": 96.90322580645162,
+            "metric": "temp_junction",
+            "min": 94.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 71.0,
+            "mean": 70.04838709677419,
+            "metric": "temp_mem",
+            "min": 69.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1066.0,
+            "mean": 931.8870967741935,
+            "metric": "voltage_mv",
+            "min": 831.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 262.0,
+            "mean": 248.29032258064515,
+            "metric": "watts",
+            "min": 228.0,
+            "phase": "100k-delegation-16-r2",
+            "samples": 62
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.80952380952381,
+            "metric": "busy_percent",
+            "min": 96,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3257.0,
+            "mean": 3000.6666666666665,
+            "metric": "core_mhz",
+            "min": 2535.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4834.0,
+            "mean": 4800.190476190476,
+            "metric": "fan_rpm",
+            "min": 4691.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 42.0,
+            "mean": 41.80952380952381,
+            "metric": "temp_edge",
+            "min": 41.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 101.0,
+            "mean": 99.23809523809524,
+            "metric": "temp_junction",
+            "min": 97.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 66.0,
+            "mean": 64.42857142857143,
+            "metric": "temp_mem",
+            "min": 64.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1059.0,
+            "mean": 965.4761904761905,
+            "metric": "voltage_mv",
+            "min": 810.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 261.0,
+            "mean": 250.14285714285714,
+            "metric": "watts",
+            "min": 241.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.76190476190476,
+            "metric": "busy_percent",
+            "min": 95,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3271.0,
+            "mean": 3082.7619047619046,
+            "metric": "core_mhz",
+            "min": 2739.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4371.0,
+            "mean": 4284.523809523809,
+            "metric": "fan_rpm",
+            "min": 4113.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 40.0,
+            "mean": 39.61904761904762,
+            "metric": "temp_edge",
+            "min": 39.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 96.0,
+            "mean": 94.04761904761905,
+            "metric": "temp_junction",
+            "min": 92.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 64.0,
+            "mean": 62.57142857142857,
+            "metric": "temp_mem",
+            "min": 62.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1069.0,
+            "mean": 992.1904761904761,
+            "metric": "voltage_mv",
+            "min": 872.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 260.0,
+            "mean": 250.0952380952381,
+            "metric": "watts",
+            "min": 246.0,
+            "phase": "100k-delegation-4-r1",
+            "samples": 21
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 100,
+            "metric": "busy_percent",
+            "min": 100,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3206.0,
+            "mean": 2967.0,
+            "metric": "core_mhz",
+            "min": 2567.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4884.0,
+            "mean": 4860.227272727273,
+            "metric": "fan_rpm",
+            "min": 4835.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 43.0,
+            "mean": 42.86363636363637,
+            "metric": "temp_edge",
+            "min": 42.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 103.0,
+            "mean": 100.63636363636364,
+            "metric": "temp_junction",
+            "min": 100.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 66.0,
+            "mean": 65.77272727272727,
+            "metric": "temp_mem",
+            "min": 64.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1042.0,
+            "mean": 954.2727272727273,
+            "metric": "voltage_mv",
+            "min": 823.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 259.0,
+            "mean": 249.1818181818182,
+            "metric": "watts",
+            "min": 240.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 100,
+            "metric": "busy_percent",
+            "min": 100,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3280.0,
+            "mean": 3041.7272727272725,
+            "metric": "core_mhz",
+            "min": 2646.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4503.0,
+            "mean": 4468.0,
+            "metric": "fan_rpm",
+            "min": 4373.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 41.0,
+            "mean": 40.95454545454545,
+            "metric": "temp_edge",
+            "min": 40.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 97.0,
+            "mean": 94.54545454545455,
+            "metric": "temp_junction",
+            "min": 94.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 65.0,
+            "mean": 64.04545454545455,
+            "metric": "temp_mem",
+            "min": 63.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1071.0,
+            "mean": 978.6818181818181,
+            "metric": "voltage_mv",
+            "min": 847.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 260.0,
+            "mean": 249.36363636363637,
+            "metric": "watts",
+            "min": 239.0,
+            "phase": "100k-delegation-4-r2",
+            "samples": 22
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.75757575757575,
+            "metric": "busy_percent",
+            "min": 93,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3130.0,
+            "mean": 2914.4545454545455,
+            "metric": "core_mhz",
+            "min": 2587.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4951.0,
+            "mean": 4912.363636363636,
+            "metric": "fan_rpm",
+            "min": 4880.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 44.0,
+            "mean": 43.75757575757576,
+            "metric": "temp_edge",
+            "min": 43.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 104.0,
+            "mean": 103.0909090909091,
+            "metric": "temp_junction",
+            "min": 101.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 70.0,
+            "mean": 67.3030303030303,
+            "metric": "temp_mem",
+            "min": 66.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1008.0,
+            "mean": 935.8181818181819,
+            "metric": "voltage_mv",
+            "min": 827.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 257.0,
+            "mean": 249.42424242424244,
+            "metric": "watts",
+            "min": 237.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.75757575757575,
+            "metric": "busy_percent",
+            "min": 93,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3165.0,
+            "mean": 2970.242424242424,
+            "metric": "core_mhz",
+            "min": 2653.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4786.0,
+            "mean": 4679.69696969697,
+            "metric": "fan_rpm",
+            "min": 4504.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 43.0,
+            "mean": 41.96969696969697,
+            "metric": "temp_edge",
+            "min": 41.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 97.0,
+            "mean": 95.66666666666667,
+            "metric": "temp_junction",
+            "min": 94.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 67.0,
+            "mean": 65.81818181818181,
+            "metric": "temp_mem",
+            "min": 64.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1017.0,
+            "mean": 953.7272727272727,
+            "metric": "voltage_mv",
+            "min": 848.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 257.0,
+            "mean": 249.33333333333334,
+            "metric": "watts",
+            "min": 237.0,
+            "phase": "100k-delegation-8-r1",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.72727272727273,
+            "metric": "busy_percent",
+            "min": 93,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3052.0,
+            "mean": 2893.3030303030305,
+            "metric": "core_mhz",
+            "min": 2571.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 5011.0,
+            "mean": 4977.666666666667,
+            "metric": "fan_rpm",
+            "min": 4949.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 45.0,
+            "mean": 44.878787878787875,
+            "metric": "temp_edge",
+            "min": 44.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 105.0,
+            "mean": 104.0909090909091,
+            "metric": "temp_junction",
+            "min": 101.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 70.0,
+            "mean": 69.42424242424242,
+            "metric": "temp_mem",
+            "min": 68.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 981.0,
+            "mean": 928.6969696969697,
+            "metric": "voltage_mv",
+            "min": 822.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 255.0,
+            "mean": 249.0,
+            "metric": "watts",
+            "min": 233.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.72727272727273,
+            "metric": "busy_percent",
+            "min": 93,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3138.0,
+            "mean": 2958.4242424242425,
+            "metric": "core_mhz",
+            "min": 2608.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4910.0,
+            "mean": 4859.151515151515,
+            "metric": "fan_rpm",
+            "min": 4758.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 43.0,
+            "mean": 43.0,
+            "metric": "temp_edge",
+            "min": 43.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 97.0,
+            "mean": 96.06060606060606,
+            "metric": "temp_junction",
+            "min": 94.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 68.0,
+            "mean": 67.03030303030303,
+            "metric": "temp_mem",
+            "min": 66.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1008.0,
+            "mean": 950.2121212121212,
+            "metric": "voltage_mv",
+            "min": 833.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 255.0,
+            "mean": 248.6060606060606,
+            "metric": "watts",
+            "min": 232.0,
+            "phase": "100k-delegation-8-r2",
+            "samples": 33
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99,
+            "metric": "busy_percent",
+            "min": 89,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3247.0,
+            "mean": 3160.7272727272725,
+            "metric": "core_mhz",
+            "min": 2687.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4694.0,
+            "mean": 4668.818181818182,
+            "metric": "fan_rpm",
+            "min": 4623.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 41.0,
+            "mean": 40.90909090909091,
+            "metric": "temp_edge",
+            "min": 40.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100.0,
+            "mean": 97.27272727272727,
+            "metric": "temp_junction",
+            "min": 95.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 64.0,
+            "mean": 63.45454545454545,
+            "metric": "temp_mem",
+            "min": 62.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1055.0,
+            "mean": 1027.909090909091,
+            "metric": "voltage_mv",
+            "min": 860.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 257.0,
+            "mean": 248.27272727272728,
+            "metric": "watts",
+            "min": 232.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99,
+            "metric": "busy_percent",
+            "min": 89,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3310.0,
+            "mean": 3226.090909090909,
+            "metric": "core_mhz",
+            "min": 2768.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4111.0,
+            "mean": 4089.090909090909,
+            "metric": "fan_rpm",
+            "min": 4047.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 39.0,
+            "mean": 38.81818181818182,
+            "metric": "temp_edge",
+            "min": 38.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 94.0,
+            "mean": 91.81818181818181,
+            "metric": "temp_junction",
+            "min": 90.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 62.0,
+            "mean": 61.09090909090909,
+            "metric": "temp_mem",
+            "min": 60.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1082.0,
+            "mean": 1053.090909090909,
+            "metric": "voltage_mv",
+            "min": 885.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 258.0,
+            "mean": 247.72727272727272,
+            "metric": "watts",
+            "min": 227.0,
+            "phase": "100k-main-cached",
+            "samples": 11
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 97.83333333333333,
+            "metric": "busy_percent",
+            "min": 0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3260.0,
+            "mean": 2717.8541666666665,
+            "metric": "core_mhz",
+            "min": 0.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4625.0,
+            "mean": 3155.2916666666665,
+            "metric": "fan_rpm",
+            "min": 1139.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1233.7916666666667,
+            "metric": "memory_mhz",
+            "min": 96.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 40.0,
+            "mean": 38.395833333333336,
+            "metric": "temp_edge",
+            "min": 30.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 102.0,
+            "mean": 96.20833333333333,
+            "metric": "temp_junction",
+            "min": 31.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 63.0,
+            "mean": 59.729166666666664,
+            "metric": "temp_mem",
+            "min": 56.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1060.0,
+            "mean": 873.8333333333334,
+            "metric": "voltage_mv",
+            "min": 24.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 259.0,
+            "mean": 244.0625,
+            "metric": "watts",
+            "min": 15.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 97.8125,
+            "metric": "busy_percent",
+            "min": 0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3317.0,
+            "mean": 2776.1666666666665,
+            "metric": "core_mhz",
+            "min": 0.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4042.0,
+            "mean": 2843.7708333333335,
+            "metric": "fan_rpm",
+            "min": 1167.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1233.7916666666667,
+            "metric": "memory_mhz",
+            "min": 96.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 38.0,
+            "mean": 36.166666666666664,
+            "metric": "temp_edge",
+            "min": 27.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 96.0,
+            "mean": 90.8125,
+            "metric": "temp_junction",
+            "min": 29.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 60.0,
+            "mean": 56.729166666666664,
+            "metric": "temp_mem",
+            "min": 52.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1087.0,
+            "mean": 892.3958333333334,
+            "metric": "voltage_mv",
+            "min": 25.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 257.0,
+            "mean": 243.95833333333334,
+            "metric": "watts",
+            "min": 12.0,
+            "phase": "100k-main-cold",
+            "samples": 48
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 98.82758620689656,
+            "metric": "busy_percent",
+            "min": 69,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3487.0,
+            "mean": 3371.344827586207,
+            "metric": "core_mhz",
+            "min": 1791.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 5228.0,
+            "mean": 5127.206896551724,
+            "metric": "fan_rpm",
+            "min": 5039.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 49.0,
+            "mean": 49.0,
+            "metric": "temp_edge",
+            "min": 49.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 98.0,
+            "mean": 96.65517241379311,
+            "metric": "temp_junction",
+            "min": 84.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 78.0,
+            "mean": 76.13793103448276,
+            "metric": "temp_mem",
+            "min": 76.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1154.0,
+            "mean": 1112.2758620689656,
+            "metric": "voltage_mv",
+            "min": 624.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 225.0,
+            "mean": 203.20689655172413,
+            "metric": "watts",
+            "min": 180.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 98.79310344827586,
+            "metric": "busy_percent",
+            "min": 69,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3510.0,
+            "mean": 3411.137931034483,
+            "metric": "core_mhz",
+            "min": 1911.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3916.0,
+            "mean": 3885.103448275862,
+            "metric": "fan_rpm",
+            "min": 3866.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 47.0,
+            "mean": 46.241379310344826,
+            "metric": "temp_edge",
+            "min": 46.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 94.0,
+            "mean": 85.58620689655173,
+            "metric": "temp_junction",
+            "min": 76.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 74.0,
+            "mean": 72.0,
+            "metric": "temp_mem",
+            "min": 70.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1160.0,
+            "mean": 1125.0,
+            "metric": "voltage_mv",
+            "min": 659.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 224.0,
+            "mean": 187.68965517241378,
+            "metric": "watts",
+            "min": 175.0,
+            "phase": "near-1m-cached",
+            "samples": 29
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.08888888888889,
+            "metric": "busy_percent",
+            "min": 75,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3483.0,
+            "mean": 2633.408547008547,
+            "metric": "core_mhz",
+            "min": 2188.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 5254.0,
+            "mean": 5229.6324786324785,
+            "metric": "fan_rpm",
+            "min": 5211.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 50.0,
+            "mean": 49.121367521367524,
+            "metric": "temp_edge",
+            "min": 47.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 109.0,
+            "mean": 107.20683760683761,
+            "metric": "temp_junction",
+            "min": 90.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 80.0,
+            "mean": 77.33675213675214,
+            "metric": "temp_mem",
+            "min": 72.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1152.0,
+            "mean": 839.6974358974359,
+            "metric": "voltage_mv",
+            "min": 739.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940972544,
+            "metric": "vram_used_bytes",
+            "min": 31940972544,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 274.0,
+            "mean": 246.97948717948717,
+            "metric": "watts",
+            "min": 171.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.07179487179488,
+            "metric": "busy_percent",
+            "min": 74,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3509.0,
+            "mean": 2701.417094017094,
+            "metric": "core_mhz",
+            "min": 2243.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 5387.0,
+            "mean": 5202.9521367521365,
+            "metric": "fan_rpm",
+            "min": 3920.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 48.0,
+            "mean": 46.80854700854701,
+            "metric": "temp_edge",
+            "min": 45.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 99.0,
+            "mean": 96.3931623931624,
+            "metric": "temp_junction",
+            "min": 78.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 76.0,
+            "mean": 73.7094017094017,
+            "metric": "temp_mem",
+            "min": 70.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1161.0,
+            "mean": 861.9965811965812,
+            "metric": "voltage_mv",
+            "min": 760.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31941025792,
+            "metric": "vram_used_bytes",
+            "min": 31941025792,
+            "phase": "near-1m-cold",
+            "samples": 585
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 276.0,
+            "mean": 246.14700854700854,
+            "metric": "watts",
+            "min": 152.0,
+            "phase": "near-1m-cold",
+            "samples": 585
+          }
+        ],
+        "bytes": 622706,
+        "modified": "2026-12-30T19:51:07-05:00",
+        "rows": 907,
+        "sha256": "f1317cb20a5facbd55169d098510e65812c089706965795c09908cf03f060c15",
+        "unparsed_rows": 0
+      }
+    },
+    {
+      "dec30": true,
+      "groups": [
+        {
+          "aggregate_tok_s": 335.4894040402442,
+          "capped": 1,
+          "group": 1,
+          "lanes": 1,
+          "phase": "throughput",
+          "recomputed": {
+            "aggregate_tok_s": 335.4894040402442,
+            "completion_tokens": 512,
+            "requests": 1,
+            "wall_seconds": 1.5261286760000985
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 1.5261286760000985,
+              "tok_s": 335.4894040402442,
+              "tokens": 512
+            }
+          ],
+          "round": 1,
+          "wall_seconds": 1.5261286760000985
+        },
+        {
+          "aggregate_tok_s": 335.2054632655775,
+          "capped": 1,
+          "group": 2,
+          "lanes": 1,
+          "phase": "throughput",
+          "recomputed": {
+            "aggregate_tok_s": 335.2054632655775,
+            "completion_tokens": 512,
+            "requests": 1,
+            "wall_seconds": 1.5274214060000304
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 1.5274214060000304,
+              "tok_s": 335.2054632655775,
+              "tokens": 512
+            }
+          ],
+          "round": 2,
+          "wall_seconds": 1.5274214060000304
+        },
+        {
+          "aggregate_tok_s": 832.4649013144459,
+          "capped": 4,
+          "group": 3,
+          "lanes": 4,
+          "phase": "throughput",
+          "recomputed": {
+            "aggregate_tok_s": 832.4649013144459,
+            "completion_tokens": 2048,
+            "requests": 4,
+            "wall_seconds": 2.460163781999995
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 2.4601013530000273,
+              "tok_s": 208.12150661013612,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 2.315705051000009,
+              "tok_s": 221.09896930910915,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 2.4218220049999672,
+              "tok_s": 211.41107766918938,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 2.261500229000035,
+              "tok_s": 226.39838521103778,
+              "tokens": 512
+            }
+          ],
+          "round": 1,
+          "wall_seconds": 2.460163781999995
+        },
+        {
+          "aggregate_tok_s": 821.1505317401327,
+          "capped": 4,
+          "group": 4,
+          "lanes": 4,
+          "phase": "throughput",
+          "recomputed": {
+            "aggregate_tok_s": 821.1505317401327,
+            "completion_tokens": 2048,
+            "requests": 4,
+            "wall_seconds": 2.4940615890000117
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 2.442675269999995,
+              "tok_s": 209.60624864393088,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 2.347098421000055,
+              "tok_s": 218.14168311776473,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 2.3471006009999655,
+              "tok_s": 218.14148050657312,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 2.4940615890000117,
+              "tok_s": 205.28763293503317,
+              "tokens": 512
+            }
+          ],
+          "round": 2,
+          "wall_seconds": 2.4940615890000117
+        },
+        {
+          "aggregate_tok_s": 1105.9954477357219,
+          "capped": 8,
+          "group": 5,
+          "lanes": 8,
+          "phase": "throughput",
+          "recomputed": {
+            "aggregate_tok_s": 1105.9954477357219,
+            "completion_tokens": 4096,
+            "requests": 8,
+            "wall_seconds": 3.70345104799992
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.663760325999988,
+              "tok_s": 139.7471325748511,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.4689254589999337,
+              "tok_s": 147.59613778141141,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.6357621890000473,
+              "tok_s": 140.82329189435148,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.635600132000036,
+              "tok_s": 140.8295690973957,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.6355836919999547,
+              "tok_s": 140.8302059244704,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.56718704299999,
+              "tok_s": 143.53046078834433,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.7033513599999424,
+              "tok_s": 138.2531524094997,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.648745172999952,
+              "tok_s": 140.3222137267098,
+              "tokens": 512
+            }
+          ],
+          "round": 1,
+          "wall_seconds": 3.70345104799992
+        },
+        {
+          "aggregate_tok_s": 1109.2689347946562,
+          "capped": 8,
+          "group": 6,
+          "lanes": 8,
+          "phase": "throughput",
+          "recomputed": {
+            "aggregate_tok_s": 1109.2689347946562,
+            "completion_tokens": 4096,
+            "requests": 8,
+            "wall_seconds": 3.69252204899999
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.506316569999967,
+              "tok_s": 146.0221830454986,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.4786737180000955,
+              "tok_s": 147.18253032777992,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.6409166729999924,
+              "tok_s": 140.623926879966,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.692215393999959,
+              "tok_s": 138.67013306754166,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.6328444069999932,
+              "tok_s": 140.9363965639283,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.623808345999919,
+              "tok_s": 141.28782515917618,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.5061323029999585,
+              "tok_s": 146.0298573336541,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 3.4788719150000134,
+              "tok_s": 147.17414509927366,
+              "tokens": 512
+            }
+          ],
+          "round": 2,
+          "wall_seconds": 3.69252204899999
+        },
+        {
+          "aggregate_tok_s": 1550.9572008307362,
+          "capped": 16,
+          "group": 7,
+          "lanes": 16,
+          "phase": "throughput",
+          "recomputed": {
+            "aggregate_tok_s": 1550.9572008307362,
+            "completion_tokens": 8192,
+            "requests": 16,
+            "wall_seconds": 5.2818994589999875
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.178656928000009,
+              "tok_s": 98.86733319438747,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 4.7052857299999005,
+              "tok_s": 108.8137956714503,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.098751030000017,
+              "tok_s": 100.41674853066876,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.0340222309999945,
+              "tok_s": 101.70793383609922,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.067966290000072,
+              "tok_s": 101.02671776058571,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.08468717300002,
+              "tok_s": 100.69449360006831,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.0851604050000105,
+              "tok_s": 100.685122832423,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 4.766213353000012,
+              "tok_s": 107.42280340382378,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.281081062999988,
+              "tok_s": 96.94984680071387,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 5.223836000999995,
+              "tok_s": 98.01226529737691,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 5.166151775000003,
+              "tok_s": 99.10665081069936,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 5.178607209000006,
+              "tok_s": 98.86828240423117,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 4.474295371999915,
+              "tok_s": 114.43142605293555,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 4.945963258999996,
+              "tok_s": 103.51876332043744,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 4.746156094000071,
+              "tok_s": 107.87677224675627,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 5.126582538999969,
+              "tok_s": 99.87159986306875,
+              "tokens": 512
+            }
+          ],
+          "round": 1,
+          "wall_seconds": 5.2818994589999875
+        },
+        {
+          "aggregate_tok_s": 1591.091755700891,
+          "capped": 16,
+          "group": 8,
+          "lanes": 16,
+          "phase": "throughput",
+          "recomputed": {
+            "aggregate_tok_s": 1591.091755700891,
+            "completion_tokens": 8192,
+            "requests": 16,
+            "wall_seconds": 5.14866598399999
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 4.937581776999991,
+              "tok_s": 103.69448509895554,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 4.792790393000018,
+              "tok_s": 106.82712115843577,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.051372054000012,
+              "tok_s": 101.35860010441408,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.133221949000017,
+              "tok_s": 99.74242397598661,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.123896704000003,
+              "tok_s": 99.92395037946488,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.0659897319999345,
+              "tok_s": 101.06613457305102,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.079953691000014,
+              "tok_s": 100.78832035557596,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 5.0048307929999964,
+              "tok_s": 102.30116085365134,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 47,
+              "seconds": 4.836378922999984,
+              "tok_s": 105.86432704127508,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 5.14813385299999,
+              "tok_s": 99.45351356815254,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 5.141900914999951,
+              "tok_s": 99.57406968041602,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 5.093580825000004,
+              "tok_s": 100.5186758767099,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 4.919505875000027,
+              "tok_s": 104.0754931510265,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 4.954971929000067,
+              "tok_s": 103.33055511443102,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 4.898798557999953,
+              "tok_s": 104.51542228938594,
+              "tokens": 512
+            },
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 48,
+              "seconds": 4.8366973780000535,
+              "tok_s": 105.85735678416768,
+              "tokens": 512
+            }
+          ],
+          "round": 2,
+          "wall_seconds": 5.14866598399999
+        },
+        {
+          "group": 9,
+          "passed": true,
+          "phase": "prefix-33k",
+          "recomputed": {
+            "aggregate_tok_s": 11.594551989014203,
+            "completion_tokens": 29,
+            "requests": 1,
+            "wall_seconds": 2.5011746919999496
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "stop",
+              "prompt_tokens": 33059,
+              "seconds": 2.5011746919999496,
+              "tok_s": 11.594551989014203,
+              "tokens": 29
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "passed": true,
+          "phase": "prefix-33k",
+          "recomputed": {
+            "aggregate_tok_s": 117.6811970892907,
+            "completion_tokens": 31,
+            "requests": 1,
+            "wall_seconds": 0.2634235609999678
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 30720,
+              "finish_reason": "stop",
+              "prompt_tokens": 33060,
+              "seconds": 0.2634235609999678,
+              "tok_s": 117.6811970892907,
+              "tokens": 31
+            }
+          ]
+        },
+        {
+          "group": 11,
+          "passed": true,
+          "phase": "prefix-33k",
+          "recomputed": {
+            "aggregate_tok_s": 109.7068566210547,
+            "completion_tokens": 29,
+            "requests": 1,
+            "wall_seconds": 0.26434081599995807
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 30720,
+              "finish_reason": "stop",
+              "prompt_tokens": 33059,
+              "seconds": 0.26434081599995807,
+              "tok_s": 109.7068566210547,
+              "tokens": 29
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "phase": "context-100k",
+          "recomputed": {
+            "aggregate_tok_s": 52.28032504927797,
+            "completion_tokens": 512,
+            "requests": 1,
+            "wall_seconds": 9.793359155999951
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 0,
+              "finish_reason": "length",
+              "prompt_tokens": 105472,
+              "seconds": 9.793359155999951,
+              "tok_s": 52.28032504927797,
+              "tokens": 512
+            }
+          ]
+        },
+        {
+          "group": 13,
+          "phase": "context-100k",
+          "recomputed": {
+            "aggregate_tok_s": 261.245610570505,
+            "completion_tokens": 512,
+            "requests": 1,
+            "wall_seconds": 1.9598415410000598
+          },
+          "request_metrics": [
+            {
+              "cached_tokens": 102400,
+              "finish_reason": "length",
+              "prompt_tokens": 105478,
+              "seconds": 1.9598415410000598,
+              "tok_s": 261.245610570505,
+              "tokens": 512
+            }
+          ]
+        }
+      ],
+      "kind": "historical replay",
+      "requests_source": {
+        "bytes": 366016,
+        "modified": "2026-12-30T19:36:51-05:00",
+        "sha256": "9a495b6df0e72e1e41856353c4134e940b5d0fb226cb72fc30c854c413b34ac4"
+      },
+      "run": 2,
+      "summary_source": {
+        "bytes": 642,
+        "modified": "2026-12-30T19:36:51-05:00",
+        "sha256": "4fae025e3590ab626de6d23742f6eb95d8943f2725c59237bf2252d74f6e8a6f"
+      },
+      "telemetry": {
+        "aggregates": [
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 100,
+            "metric": "busy_percent",
+            "min": 100,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3304.0,
+            "mean": 3277.5333333333333,
+            "metric": "core_mhz",
+            "min": 3259.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 2649.0,
+            "mean": 1645.2666666666667,
+            "metric": "fan_rpm",
+            "min": 1134.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 38.0,
+            "mean": 36.86666666666667,
+            "metric": "temp_edge",
+            "min": 34.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 95.0,
+            "mean": 90.2,
+            "metric": "temp_junction",
+            "min": 70.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 60.0,
+            "mean": 58.266666666666666,
+            "metric": "temp_mem",
+            "min": 56.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1080.0,
+            "mean": 1068.2,
+            "metric": "voltage_mv",
+            "min": 1060.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31930130432,
+            "mean": 31930130432,
+            "metric": "vram_used_bytes",
+            "min": 31930130432,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 253.0,
+            "mean": 248.13333333333333,
+            "metric": "watts",
+            "min": 238.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 100,
+            "metric": "busy_percent",
+            "min": 100,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3322.0,
+            "mean": 3304.866666666667,
+            "metric": "core_mhz",
+            "min": 3270.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 2426.0,
+            "mean": 1537.2666666666667,
+            "metric": "fan_rpm",
+            "min": 1167.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 36.0,
+            "mean": 34.4,
+            "metric": "temp_edge",
+            "min": 31.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 90.0,
+            "mean": 85.0,
+            "metric": "temp_junction",
+            "min": 68.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 56.0,
+            "mean": 54.93333333333333,
+            "metric": "temp_mem",
+            "min": 53.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1088.0,
+            "mean": 1080.4666666666667,
+            "metric": "voltage_mv",
+            "min": 1065.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31930187776,
+            "mean": 31930187776,
+            "metric": "vram_used_bytes",
+            "min": 31930187776,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 251.0,
+            "mean": 247.93333333333334,
+            "metric": "watts",
+            "min": 236.0,
+            "phase": "concurrency-1",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.9423076923077,
+            "metric": "busy_percent",
+            "min": 98,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3027.0,
+            "mean": 2951.1346153846152,
+            "metric": "core_mhz",
+            "min": 2756.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4932.0,
+            "mean": 4880.615384615385,
+            "metric": "fan_rpm",
+            "min": 4824.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 44.0,
+            "mean": 42.92307692307692,
+            "metric": "temp_edge",
+            "min": 42.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 103.0,
+            "mean": 101.1923076923077,
+            "metric": "temp_junction",
+            "min": 100.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 70.0,
+            "mean": 66.78846153846153,
+            "metric": "temp_mem",
+            "min": 65.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 976.0,
+            "mean": 946.6923076923077,
+            "metric": "voltage_mv",
+            "min": 883.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31935500288,
+            "mean": 31934572701.53846,
+            "metric": "vram_used_bytes",
+            "min": 31933403136,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 273.0,
+            "mean": 249.94230769230768,
+            "metric": "watts",
+            "min": 243.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.9423076923077,
+            "metric": "busy_percent",
+            "min": 98,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3123.0,
+            "mean": 3023.019230769231,
+            "metric": "core_mhz",
+            "min": 2926.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4737.0,
+            "mean": 4593.884615384615,
+            "metric": "fan_rpm",
+            "min": 4366.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 42.0,
+            "mean": 41.07692307692308,
+            "metric": "temp_edge",
+            "min": 40.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 96.0,
+            "mean": 95.15384615384616,
+            "metric": "temp_junction",
+            "min": 94.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 66.0,
+            "mean": 65.01923076923077,
+            "metric": "temp_mem",
+            "min": 63.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1005.0,
+            "mean": 970.5961538461538,
+            "metric": "voltage_mv",
+            "min": 940.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31935557632,
+            "mean": 31934630045.53846,
+            "metric": "vram_used_bytes",
+            "min": 31933460480,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 268.0,
+            "mean": 249.40384615384616,
+            "metric": "watts",
+            "min": 236.0,
+            "phase": "concurrency-16",
+            "samples": 52
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.95833333333333,
+            "metric": "busy_percent",
+            "min": 99,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3195.0,
+            "mean": 3115.75,
+            "metric": "core_mhz",
+            "min": 3073.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4181.0,
+            "mean": 3541.4166666666665,
+            "metric": "fan_rpm",
+            "min": 2861.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 40.0,
+            "mean": 39.208333333333336,
+            "metric": "temp_edge",
+            "min": 38.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 98.0,
+            "mean": 97.0,
+            "metric": "temp_junction",
+            "min": 96.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 63.0,
+            "mean": 61.416666666666664,
+            "metric": "temp_mem",
+            "min": 60.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1034.0,
+            "mean": 1003.2916666666666,
+            "metric": "voltage_mv",
+            "min": 988.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31931305984,
+            "mean": 31931305984,
+            "metric": "vram_used_bytes",
+            "min": 31931305984,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 253.0,
+            "mean": 249.45833333333334,
+            "metric": "watts",
+            "min": 242.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.95833333333333,
+            "metric": "busy_percent",
+            "min": 99,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3252.0,
+            "mean": 3181.0833333333335,
+            "metric": "core_mhz",
+            "min": 3145.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3601.0,
+            "mean": 3266.75,
+            "metric": "fan_rpm",
+            "min": 2611.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 38.0,
+            "mean": 36.875,
+            "metric": "temp_edge",
+            "min": 36.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 92.0,
+            "mean": 91.25,
+            "metric": "temp_junction",
+            "min": 90.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 60.0,
+            "mean": 58.166666666666664,
+            "metric": "temp_mem",
+            "min": 56.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1054.0,
+            "mean": 1022.0,
+            "metric": "voltage_mv",
+            "min": 1009.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31931363328,
+            "mean": 31931363328,
+            "metric": "vram_used_bytes",
+            "min": 31931363328,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 253.0,
+            "mean": 249.75,
+            "metric": "watts",
+            "min": 249.0,
+            "phase": "concurrency-4",
+            "samples": 24
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.94594594594595,
+            "metric": "busy_percent",
+            "min": 99,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3155.0,
+            "mean": 3026.2702702702704,
+            "metric": "core_mhz",
+            "min": 2986.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4830.0,
+            "mean": 4650.8378378378375,
+            "metric": "fan_rpm",
+            "min": 4217.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 42.0,
+            "mean": 41.0,
+            "metric": "temp_edge",
+            "min": 40.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100.0,
+            "mean": 98.32432432432432,
+            "metric": "temp_junction",
+            "min": 97.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 66.0,
+            "mean": 63.86486486486486,
+            "metric": "temp_mem",
+            "min": 62.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1020.0,
+            "mean": 972.2432432432432,
+            "metric": "voltage_mv",
+            "min": 957.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31933403136,
+            "mean": 31932382899.89189,
+            "metric": "vram_used_bytes",
+            "min": 31931305984,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 251.0,
+            "mean": 249.45945945945945,
+            "metric": "watts",
+            "min": 246.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.94594594594595,
+            "metric": "busy_percent",
+            "min": 99,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3205.0,
+            "mean": 3110.5135135135133,
+            "metric": "core_mhz",
+            "min": 3083.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4365.0,
+            "mean": 4102.5675675675675,
+            "metric": "fan_rpm",
+            "min": 3631.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 40.0,
+            "mean": 39.054054054054056,
+            "metric": "temp_edge",
+            "min": 38.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 94.0,
+            "mean": 93.48648648648648,
+            "metric": "temp_junction",
+            "min": 92.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 64.0,
+            "mean": 61.91891891891892,
+            "metric": "temp_mem",
+            "min": 60.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1038.0,
+            "mean": 999.5945945945946,
+            "metric": "voltage_mv",
+            "min": 990.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31933460480,
+            "mean": 31932496923.675674,
+            "metric": "vram_used_bytes",
+            "min": 31931363328,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 252.0,
+            "mean": 249.40540540540542,
+            "metric": "watts",
+            "min": 243.0,
+            "phase": "concurrency-8",
+            "samples": 37
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.79310344827586,
+            "metric": "busy_percent",
+            "min": 97,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 3195.0,
+            "mean": 2772.689655172414,
+            "metric": "core_mhz",
+            "min": 2580.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 5083.0,
+            "mean": 5024.568965517241,
+            "metric": "fan_rpm",
+            "min": 4966.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 46.0,
+            "mean": 45.327586206896555,
+            "metric": "temp_edge",
+            "min": 45.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 106.0,
+            "mean": 104.72413793103448,
+            "metric": "temp_junction",
+            "min": 101.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 72.0,
+            "mean": 69.77586206896552,
+            "metric": "temp_mem",
+            "min": 68.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1038.0,
+            "mean": 891.3793103448276,
+            "metric": "voltage_mv",
+            "min": 824.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31940972544,
+            "mean": 31940610966.068966,
+            "metric": "vram_used_bytes",
+            "min": 31936778240,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 265.0,
+            "mean": 249.8448275862069,
+            "metric": "watts",
+            "min": 244.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.77586206896552,
+            "metric": "busy_percent",
+            "min": 96,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3277.0,
+            "mean": 2828.8275862068967,
+            "metric": "core_mhz",
+            "min": 2619.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 5147.0,
+            "mean": 5055.137931034483,
+            "metric": "fan_rpm",
+            "min": 4912.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 44.0,
+            "mean": 43.310344827586206,
+            "metric": "temp_edge",
+            "min": 43.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 98.0,
+            "mean": 96.72413793103448,
+            "metric": "temp_junction",
+            "min": 94.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 69.0,
+            "mean": 67.6896551724138,
+            "metric": "temp_mem",
+            "min": 66.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1066.0,
+            "mean": 909.5,
+            "metric": "voltage_mv",
+            "min": 837.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31941025792,
+            "mean": 31940664214.068966,
+            "metric": "vram_used_bytes",
+            "min": 31936831488,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 269.0,
+            "mean": 250.29310344827587,
+            "metric": "watts",
+            "min": 244.0,
+            "phase": "context-100k",
+            "samples": 58
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 100,
+            "mean": 99.53333333333333,
+            "metric": "busy_percent",
+            "min": 98,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 2903.0,
+            "mean": 2656.733333333333,
+            "metric": "core_mhz",
+            "min": 2587.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 4968.0,
+            "mean": 4947.133333333333,
+            "metric": "fan_rpm",
+            "min": 4930.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 45.0,
+            "mean": 44.2,
+            "metric": "temp_edge",
+            "min": 44.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 106.0,
+            "mean": 104.8,
+            "metric": "temp_junction",
+            "min": 103.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 69.0,
+            "mean": 68.06666666666666,
+            "metric": "temp_mem",
+            "min": 68.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 934.0,
+            "mean": 850.4,
+            "metric": "voltage_mv",
+            "min": 827.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31936778240,
+            "mean": 31936778240,
+            "metric": "vram_used_bytes",
+            "min": 31936778240,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 253.0,
+            "mean": 249.2,
+            "metric": "watts",
+            "min": 243.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 100,
+            "mean": 99.6,
+            "metric": "busy_percent",
+            "min": 98,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 2937.0,
+            "mean": 2711.0666666666666,
+            "metric": "core_mhz",
+            "min": 2650.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 4946.0,
+            "mean": 4849.733333333334,
+            "metric": "fan_rpm",
+            "min": 4741.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 1258.0,
+            "metric": "memory_mhz",
+            "min": 1258.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 43.0,
+            "mean": 42.86666666666667,
+            "metric": "temp_edge",
+            "min": 42.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 99.0,
+            "mean": 97.66666666666667,
+            "metric": "temp_junction",
+            "min": 96.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 66.0,
+            "mean": 66.0,
+            "metric": "temp_mem",
+            "min": 66.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 946.0,
+            "mean": 867.7333333333333,
+            "metric": "voltage_mv",
+            "min": 847.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31936831488,
+            "mean": 31936831488,
+            "metric": "vram_used_bytes",
+            "min": 31936831488,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 252.0,
+            "mean": 248.73333333333332,
+            "metric": "watts",
+            "min": 242.0,
+            "phase": "prefix-33k",
+            "samples": 15
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 86,
+            "mean": 43,
+            "metric": "busy_percent",
+            "min": 0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 2979.0,
+            "mean": 1489.5,
+            "metric": "core_mhz",
+            "min": 0.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1143.0,
+            "mean": 1142.5,
+            "metric": "fan_rpm",
+            "min": 1142.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 1258.0,
+            "mean": 677.0,
+            "metric": "memory_mhz",
+            "min": 96.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 32.0,
+            "mean": 32.0,
+            "metric": "temp_edge",
+            "min": 32.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 48.0,
+            "mean": 40.5,
+            "metric": "temp_junction",
+            "min": 33.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 56.0,
+            "mean": 56.0,
+            "metric": "temp_mem",
+            "min": 56.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 983.0,
+            "mean": 503.5,
+            "metric": "voltage_mv",
+            "min": 24.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 31930130432,
+            "mean": 31867881472,
+            "metric": "vram_used_bytes",
+            "min": 31805632512,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-1",
+            "max": 178.0,
+            "mean": 96.5,
+            "metric": "watts",
+            "min": 15.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 86,
+            "mean": 43,
+            "metric": "busy_percent",
+            "min": 0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 3039.0,
+            "mean": 1670.5,
+            "metric": "core_mhz",
+            "min": 302.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1177.0,
+            "mean": 1176.5,
+            "metric": "fan_rpm",
+            "min": 1176.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 1258.0,
+            "mean": 857.0,
+            "metric": "memory_mhz",
+            "min": 456.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 250.0,
+            "mean": 250.0,
+            "metric": "power_cap_w",
+            "min": 250.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 29.0,
+            "mean": 28.5,
+            "metric": "temp_edge",
+            "min": 28.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 46.0,
+            "mean": 38.5,
+            "metric": "temp_junction",
+            "min": 31.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 52.0,
+            "mean": 52.0,
+            "metric": "temp_mem",
+            "min": 52.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 990.0,
+            "mean": 928.5,
+            "metric": "voltage_mv",
+            "min": 867.0,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 34208743424,
+            "mean": 34208743424,
+            "metric": "vram_total_bytes",
+            "min": 34208743424,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 31930187776,
+            "mean": 31868338176,
+            "metric": "vram_used_bytes",
+            "min": 31806488576,
+            "phase": "warmup",
+            "samples": 2
+          },
+          {
+            "gpu": "gpu-2",
+            "max": 178.0,
+            "mean": 97.5,
+            "metric": "watts",
+            "min": 17.0,
+            "phase": "warmup",
+            "samples": 2
+          }
+        ],
+        "bytes": 139136,
+        "modified": "2026-12-30T19:36:51-05:00",
+        "rows": 203,
+        "sha256": "982ca5c4f55979b6f4375554968253e080166c055559710e83f819382fa5480a",
+        "unparsed_rows": 0
+      }
+    }
+  ]
+}

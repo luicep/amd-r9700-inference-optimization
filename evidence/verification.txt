@@ -1,0 +1,26 @@
+PASS: evidence integrity
+PASS: group 1 100k-main-cold
+PASS: group 2 100k-main-cached
+PASS: group 3 100k-delegation-4-r1
+PASS: group 4 100k-delegation-4-r2
+PASS: group 5 100k-delegation-8-r1
+PASS: group 6 100k-delegation-8-r2
+PASS: group 7 100k-delegation-16-r1
+PASS: group 8 100k-delegation-16-r2
+PASS: group 9 near-1m-cold
+PASS: group 10 near-1m-cached
+PASS: group 1 throughput
+PASS: group 2 throughput
+PASS: group 3 throughput
+PASS: group 4 throughput
+PASS: group 5 throughput
+PASS: group 6 throughput
+PASS: group 7 throughput
+PASS: group 8 throughput
+PASS: group 9 prefix-33k
+PASS: group 10 prefix-33k
+PASS: group 11 prefix-33k
+PASS: group 12 context-100k
+PASS: group 13 context-100k
+PASS: near-million-token prompt
+PASS: short prompt aggregate exceeds 1591 tokens/s

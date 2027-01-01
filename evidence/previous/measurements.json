@@ -1,0 +1,47 @@
+{
+  "llm": {
+    "context_capacity": 65536,
+    "track": "custom",
+    "decode": {
+      "short": {
+        "median_tokens_per_second": 138.60314,
+        "min": 133.333333,
+        "max": 139.100196,
+        "repetitions": 3
+      },
+      "prompt-4k": {
+        "median_tokens_per_second": 128.269366,
+        "min": 116.234194,
+        "max": 139.665566,
+        "repetitions": 3
+      },
+      "prompt-16k": {
+        "median_tokens_per_second": 127.731763,
+        "min": 122.018064,
+        "max": 131.921363,
+        "repetitions": 3
+      }
+    },
+    "sanity_passed": 11,
+    "sanity_total": 12,
+    "source": "A01"
+  },
+  "hermes": {
+    "historical_qa": {
+      "PASS": 134,
+      "LIMIT": 1,
+      "REVIEW": 8,
+      "INFO": 26,
+      "NOT RUN": 8
+    },
+    "source": "A02",
+    "custom_worktree_file_examples": [
+      "agent/professional33.py",
+      "professional-terminal-toolbar.tsx",
+      "professional-workspace.ts",
+      "sidebar-order.ts"
+    ],
+    "source_worktree": "A03",
+    "qualification": "QA and working-tree status are different snapshots; not a full native runtime certification"
+  }
+}

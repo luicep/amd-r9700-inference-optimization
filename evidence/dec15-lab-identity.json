@@ -1,0 +1,13 @@
+{
+  "original_sha256": "84e5053b19c70091572eeff95fa1a70eb4af39cde8fa5615369834f9e1d50bc0",
+  "selected_original_lines": [
+    "- no model file could be hashed",
+    "- GPU: AMD Radeon AI PRO R9700",
+    "- CPU: AMD Ryzen 7 9800X3D 8-Core Processor; RAM: 60.4 GiB",
+    "- OS: Fedora Linux 45 (KDE Plasma Desktop Edition) 7.3.8-300.fc45.x86_64; drivers: gpu-driver 7.3.8-300.fc45.x86_64; runtime: not measured",
+    "- Strata commit: `3c18849d1ec6a9d737c05a691b0f339f502da6e5`; engine strata-q4-lite-serve-0; release build",
+    "- Model: qwen4-35b-a3b-ultra; quantization not measured; revision not measured; source revision not measured",
+    "- Track: **custom** (Unbound Ultra native MTP spec2)",
+    "- Context 65536 tokens; server capacity 1 slot(s)"
+  ]
+}

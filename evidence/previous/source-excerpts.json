@@ -1,0 +1,107 @@
+{
+  "description": "Source-bound excerpts, not entire original artifacts. Original member hashes identify the inspected source, not this derived file. Private source locations retained in the review register.",
+  "excerpts": [
+    {
+      "source_id": "A01",
+      "source_member_sha256": "c94965bb93896d4b043b67fcb7fa1cb432cea8e7bc6fd5316b7c07823a48d781",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": {
+        "configuration": {
+          "track": "custom",
+          "context_tokens": 65536,
+          "server_capacity": 1
+        },
+        "summaries": [
+          {
+            "case_id": "short",
+            "metric": "decode_tps",
+            "unit": "tokens/s",
+            "median": 138.60314,
+            "min": 133.333333,
+            "max": 139.100196,
+            "n": 3,
+            "included_request_ids": [
+              "performance-short-r1",
+              "performance-short-r2",
+              "performance-short-r3"
+            ]
+          },
+          {
+            "case_id": "prompt-4k",
+            "metric": "decode_tps",
+            "unit": "tokens/s",
+            "median": 128.269366,
+            "min": 116.234194,
+            "max": 139.665566,
+            "n": 3,
+            "included_request_ids": [
+              "performance-prompt-4k-r1",
+              "performance-prompt-4k-r2",
+              "performance-prompt-4k-r3"
+            ]
+          },
+          {
+            "case_id": "prompt-16k",
+            "metric": "decode_tps",
+            "unit": "tokens/s",
+            "median": 127.731763,
+            "min": 122.018064,
+            "max": 131.921363,
+            "n": 3,
+            "included_request_ids": [
+              "performance-prompt-16k-r1",
+              "performance-prompt-16k-r2",
+              "performance-prompt-16k-r3"
+            ]
+          }
+        ],
+        "quality": {
+          "passed": 11,
+          "total": 12,
+          "categories": {
+            "instruction": {
+              "passed": 3,
+              "total": 4
+            },
+            "retrieval": {
+              "passed": 4,
+              "total": 4
+            },
+            "tool_call": {
+              "passed": 4,
+              "total": 4
+            }
+          }
+        }
+      }
+    },
+    {
+      "source_id": "A02",
+      "source_member_sha256": "3f0874f2c94c00cc6f894e6a7ff9592ae5401f6d67fc0c048f81026c7bc724cf",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": {
+        "summary": {
+          "PASS": 134,
+          "LIMIT": 1,
+          "REVIEW": 8,
+          "INFO": 26,
+          "NOT RUN": 8
+        }
+      },
+      "note": "Historical cumulative QA, not V3.3 runtime certification."
+    },
+    {
+      "source_id": "A03",
+      "source_member_sha256": "36741bf33a4113272db9870b8d1569621f1ada20968d8129d38f3a4bc2446870",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": [
+        "?? agent/professional33.py",
+        "?? apps/desktop/src/app/right-sidebar/terminal/professional-terminal-toolbar.tsx",
+        "?? apps/desktop/src/i18n/sidebar-order.ts",
+        "?? apps/desktop/src/store/professional-workspace.ts",
+        "?? apps/desktop/src/store/sidebar-order.ts"
+      ],
+      "note": "Selected original git-status lines; untracked files, not proof of a committed or running integration."
+    }
+  ]
+}

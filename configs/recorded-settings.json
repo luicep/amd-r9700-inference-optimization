@@ -1,0 +1,14 @@
+{
+  "scope": "Non-executable collected configuration snapshot; not runtime readback or validated launch options.",
+  "source": "../evidence/benchmark-dec30.json",
+  "source_sha256": "4c6cd9105a16bee1ca6f96abda4a9d388cbcb3b005e1325308a27e55b7d598ed",
+  "selected_settings": {
+    "checkpoint-slots": 32,
+    "gpu-headroom-mib": 2048,
+    "kv-cache-dtype": "i8",
+    "max-model-len": 1048576,
+    "max-num-seqs": 16,
+    "num-speculative-tokens": 3,
+    "tp": 2
+  }
+}

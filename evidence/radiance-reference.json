@@ -1,0 +1,54 @@
+{
+  "reference_readme_sha256": "fa71e466cc6b9974eb64f6c7c55842cd1195dfad988917857f3f336cc1aa16cf",
+  "date": "2026-11-08",
+  "scope": "Reference research from archived SGLang repository, not owner workstation measurements. Different quantizations and speculative settings are not strict engine-only comparisons.",
+  "comparison_rows": [
+    "| radiance A, FP8 | 35.5 | 31.8 | 64 | 35.4 / 35.6 | 68.4 / 34.8 | 117 / 33.0 | 193 / 29.8 | 3,876 / 4,007 / 4,033 |",
+    "| radiance B, FP8 + DFlash2 K7 | 124.1 | 87.4 | 57 | 106 / 123 | 201 / 130 | 319 / 109 | 405 / 84.8 | 4,033 / 4,165 / 4,116 |",
+    "| radiance C, MXFP4 W4A8 | 51.5 | 43.8 | 67 | 51.2 / 51.6 | 98.2 / 49.6 | 173 / 47.2 | 281 / 42.7 | 3,855 / 4,127 / 4,098 |",
+    "| radiance D, MXFP4 + DFlash2 K7 | **171.0** | **133.3** | 65 | 150 / 174 | 283 / 169 | 415 / 137 | 591 / 101 | 4,023 / 4,268 / 4,192 |",
+    "| SGLang no-spec, graphs bs 1\u20138 | 23.2 | 21.2 | 128 | 23.1 / 23.2 | 43.4 / 22.1 | 75.3 / 20.8 | 127 / 19.0 | 1,876 / 1,814 / 1,818 |",
+    "| SGLang DSpark, 4 requests | 68.6 | 52.8 | 187 | 61.4 / 72.3 | 89.7 / 57.4 | 128 / 39.3 | 129 / 39.3 (queued) | 1,774 / 1,721 / 1,803 |",
+    "| radiance A, FP8 | 35.4 | 35.0 | 33.7 | 30.4 | 4,137 / 3,631 / 2,520 | \u2014 |",
+    "| radiance B, FP8 + DFlash2 K7 | 99.9 | 99.7 | 87.9 | 91.0 | 4,248 / 3,670 / 2,536 | 3.1\u20134.6 (BB), 3.7 (sweep) |",
+    "| radiance C, MXFP4 W4A8 | 51.6 | 50.8 | 47.4 | 41.0 | 4,200 / 3,682 / 2,548 | \u2014 |",
+    "| radiance D, MXFP4 + DFlash2 K7 | 136.2 | **163.8** | **148.4** | **163.8** | 4,304 / 3,721 / 2,561 | 3.3\u20134.3 (BB), 4.7 (sweep) |"
+  ],
+  "individual_reports": [
+    {
+      "arm": "betterbench-radiance-a",
+      "source_sha256": "e0c848c05550a9240f58c43d227a005591e439b7d2602370d7e358c5fd470ac6",
+      "host_scope": "Archived report names a different host and Ryzen 9 7900 CPU; not attributed to portfolio owner workstation.",
+      "model_line": "`Qwen3.8-27B-FP8`",
+      "combined": "**Combined (weighted code:0.25, reasoning:0.2, prose:0.12, json:0.12, file_edit:0.1, summarization:0.09, math:0.07, chat:0.05)** \u2014 decode t/s median \u2248 **35.5**, ITL 1%-low \u2248 **31.8 t/s**, TTFT p50 \u2248 **64 ms**"
+    },
+    {
+      "arm": "betterbench-radiance-b",
+      "source_sha256": "632d62a59b5c51026011adf9d4471bb040c4b8b757abe96075ddebccc01a9d56",
+      "host_scope": "Archived report names a different host and Ryzen 9 7900 CPU; not attributed to portfolio owner workstation.",
+      "model_line": "`Qwen3.8-27B-FP8`",
+      "combined": "**Combined (weighted code:0.25, reasoning:0.2, prose:0.12, json:0.12, file_edit:0.1, summarization:0.09, math:0.07, chat:0.05)** \u2014 decode t/s median \u2248 **124.1**, ITL 1%-low \u2248 **87.4 t/s**, TTFT p50 \u2248 **57 ms**"
+    },
+    {
+      "arm": "betterbench-radiance-d",
+      "source_sha256": "945fc098e79b8df5bdd21ed4999dbf3e762637d497364370fcfa44b943502424",
+      "host_scope": "Archived report names a different host and Ryzen 9 7900 CPU; not attributed to portfolio owner workstation.",
+      "model_line": "`Qwen3.8-27B-Quark-MXFP4`",
+      "combined": "**Combined (weighted code:0.25, reasoning:0.2, prose:0.12, json:0.12, file_edit:0.1, summarization:0.09, math:0.07, chat:0.05)** \u2014 decode t/s median \u2248 **171.0**, ITL 1%-low \u2248 **133.3 t/s**, TTFT p50 \u2248 **65 ms**"
+    },
+    {
+      "arm": "betterbench-sglang-nospec",
+      "source_sha256": "f77e6305d5c42bd1ee64e441f46924a1125eeb1ff403805683610d0f61f72673",
+      "host_scope": "Archived report names a different host and Ryzen 9 7900 CPU; not attributed to portfolio owner workstation.",
+      "model_line": "`Qwen3.8-27B-FP8`",
+      "combined": "**Combined (weighted code:0.25, reasoning:0.2, prose:0.12, json:0.12, file_edit:0.1, summarization:0.09, math:0.07, chat:0.05)** \u2014 decode t/s median \u2248 **23.2**, ITL 1%-low \u2248 **21.2 t/s**, TTFT p50 \u2248 **128 ms**"
+    },
+    {
+      "arm": "betterbench-sglang-dspark",
+      "source_sha256": "ef528e32ff2de1f1da10bf1d4d4c70df237b8939cfa51746c61c6ed26dd2642d",
+      "host_scope": "Archived report names a different host and Ryzen 9 7900 CPU; not attributed to portfolio owner workstation.",
+      "model_line": "`Qwen3.8-27B-FP8`",
+      "combined": "**Combined (weighted code:0.25, reasoning:0.2, prose:0.12, json:0.12, file_edit:0.1, summarization:0.09, math:0.07, chat:0.05)** \u2014 decode t/s median \u2248 **68.6**, ITL 1%-low \u2248 **52.8 t/s**, TTFT p50 \u2248 **187 ms**"
+    }
+  ]
+}
